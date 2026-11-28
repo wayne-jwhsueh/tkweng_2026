@@ -13,6 +13,40 @@ permalink: "/en/media/index.html"
   <h2 class="section-title">Interview Videos</h2>
   <article class="media-entry">
     <div class="media-entry-head">
+      <h3>Episode 1: Through the Valley, Grace Follows</h3>
+      <span class="media-entry-date">2026</span>
+    </div>
+    <div class="media-embed-wrap">
+      <iframe
+        src="https://www.youtube.com/embed/YnOLYzcLmYA"
+        title="Episode 1: Through the Valley, Grace Follows"
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen
+      ></iframe>
+    </div>
+  </article>
+
+  <article class="media-entry">
+    <div class="media-entry-head">
+      <h3>Episode 2: Praise on Canvas (Part 2): Painting as Witness, a Lifelong Calling</h3>
+      <span class="media-entry-date">2026</span>
+    </div>
+    <div class="media-embed-wrap">
+      <iframe
+        src="https://www.youtube.com/embed/Wrrm-uHwqAw"
+        title="Episode 2: Praise on Canvas (Part 2): Painting as Witness, a Lifelong Calling"
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen
+      ></iframe>
+    </div>
+  </article>
+
+  <article class="media-entry">
+    <div class="media-entry-head">
       <h3>GoodTV Interview in Taiwan (Mandarin)</h3>
       <span class="media-entry-date">2013</span>
     </div>

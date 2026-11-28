@@ -31,7 +31,7 @@ permalink: "/en/news/2026-10-22--01--xiaorenwu-valley-of-grace/"
 
 Not long ago, I was invited to an interview program to share the story of my life's journey. The theme of this episode is *Through the Valley, Grace Follows*. It speaks of the low points and struggles in my life, and bears witness to how God upheld and guided me and my family through every hardship.
 
-I am only an ordinary person. If there is anything worth sharing, it is all by God's grace. If you have time, I warmly invite you to watch, and I hope this testimony brings you a little encouragement and comfort.
+I am only an ordinary person. If there is anything worth sharing, it is all by God's grace. If you have time, I warmly invite you to watch, and I hope this testimony brings you encouragement and comfort.
 
 Video link: <a href="https://youtu.be/YnOLYzcLmYA" target="_blank" rel="noopener noreferrer">https://youtu.be/YnOLYzcLmYA</a>
 

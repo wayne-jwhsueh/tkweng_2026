@@ -13,6 +13,40 @@ permalink: "/zh/media/index.html"
   <h2 class="section-title">訪談影片</h2>
   <article class="media-entry">
     <div class="media-entry-head">
+      <h3>《小人物大故事》第一集：行過幽谷、恩典相隨</h3>
+      <span class="media-entry-date">2026</span>
+    </div>
+    <div class="media-embed-wrap">
+      <iframe
+        src="https://www.youtube.com/embed/YnOLYzcLmYA"
+        title="《小人物大故事》第一集：行過幽谷、恩典相隨"
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen
+      ></iframe>
+    </div>
+  </article>
+
+  <article class="media-entry">
+    <div class="media-entry-head">
+      <h3>《小人物大故事》第二集：畫布上的讚美（二）：以畫為證、一生呼召</h3>
+      <span class="media-entry-date">2026</span>
+    </div>
+    <div class="media-embed-wrap">
+      <iframe
+        src="https://www.youtube.com/embed/Wrrm-uHwqAw"
+        title="《小人物大故事》第二集：畫布上的讚美（二）：以畫為證、一生呼召"
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen
+      ></iframe>
+    </div>
+  </article>
+
+  <article class="media-entry">
+    <div class="media-entry-head">
       <h3>好消息電視訪談－翁登科（國語）</h3>
       <span class="media-entry-date">2013</span>
     </div>
