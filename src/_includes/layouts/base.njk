@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{{ title }} | {{ site.siteNameEn }}</title>
-    <meta name="description" content="{{ description or site.descriptionEn }}" />
+    <meta name="description" content="{{ description or summary or site.descriptionEn }}" />
     {% include "partials/seo.njk" %}
     {% include "partials/structured-data.njk" %}
     <link rel="preconnect" href="https://fonts.googleapis.com" />

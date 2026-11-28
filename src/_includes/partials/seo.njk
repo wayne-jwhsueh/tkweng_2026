@@ -12,7 +12,7 @@
 {% endif %}
 
 {% set pageImage = image or cover or site.defaultImage %}
-{% set pageDescription = description or site.descriptionEn %}
+{% set pageDescription = description or summary or site.descriptionEn %}
 {% set pageOgType = ogType or "website" %}
 {% set pageSiteName = site.siteNameZh if lang == "zh" else site.siteNameEn %}
 {% set pageTitle = title + " | " + pageSiteName %}
